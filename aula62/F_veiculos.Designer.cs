@@ -50,6 +50,8 @@
             this.Name = "F_veiculos";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Lista de veículos";
+            this.FormClosed += new System.Windows.Forms.FormClosedEventHandler(this.F_veiculos_FormClosed);
+            this.Load += new System.EventHandler(this.F_veiculos_Load);
             this.ResumeLayout(false);
             this.PerformLayout();
 

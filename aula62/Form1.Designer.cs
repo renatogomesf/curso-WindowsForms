@@ -34,6 +34,7 @@
             this.tb_listaVeiculos = new System.Windows.Forms.TextBox();
             this.btn_limpar = new System.Windows.Forms.Button();
             this.btn_mostrar = new System.Windows.Forms.Button();
+            this.btn_valNum = new System.Windows.Forms.Button();
             this.SuspendLayout();
             // 
             // btn_adicionar
@@ -85,7 +86,7 @@
             // 
             // btn_mostrar
             // 
-            this.btn_mostrar.Location = new System.Drawing.Point(13, 413);
+            this.btn_mostrar.Location = new System.Drawing.Point(13, 403);
             this.btn_mostrar.Name = "btn_mostrar";
             this.btn_mostrar.Size = new System.Drawing.Size(336, 23);
             this.btn_mostrar.TabIndex = 5;
@@ -93,9 +94,20 @@
             this.btn_mostrar.UseVisualStyleBackColor = true;
             this.btn_mostrar.Click += new System.EventHandler(this.btn_mostrar_Click);
             // 
+            // btn_valNum
+            // 
+            this.btn_valNum.Location = new System.Drawing.Point(12, 433);
+            this.btn_valNum.Name = "btn_valNum";
+            this.btn_valNum.Size = new System.Drawing.Size(337, 23);
+            this.btn_valNum.TabIndex = 6;
+            this.btn_valNum.Text = "Valor da variável num";
+            this.btn_valNum.UseVisualStyleBackColor = true;
+            this.btn_valNum.Click += new System.EventHandler(this.btn_valNum_Click);
+            // 
             // F_principal
             // 
-            this.ClientSize = new System.Drawing.Size(361, 448);
+            this.ClientSize = new System.Drawing.Size(361, 476);
+            this.Controls.Add(this.btn_valNum);
             this.Controls.Add(this.btn_mostrar);
             this.Controls.Add(this.btn_limpar);
             this.Controls.Add(this.tb_listaVeiculos);
@@ -107,6 +119,7 @@
             this.Name = "F_principal";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "CFB Cursos";
+            this.Load += new System.EventHandler(this.F_principal_Load);
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -117,9 +130,10 @@
         private System.Windows.Forms.Button btn_adicionar;
         private System.Windows.Forms.Label label1;
         private System.Windows.Forms.TextBox tb_veiculo;
-        private System.Windows.Forms.TextBox tb_listaVeiculos;
         private System.Windows.Forms.Button btn_limpar;
         private System.Windows.Forms.Button btn_mostrar;
+        private System.Windows.Forms.Button btn_valNum;
+        public System.Windows.Forms.TextBox tb_listaVeiculos;
     }
 }
 
